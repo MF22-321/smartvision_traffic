@@ -1,0 +1,30 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/
+*.log
+*.sqlite3
+/build/
+/.dart_tool/
+/.packages
+/pubspec.lock
+
+# Flutter
+**/build/
+**/ios/Flutter/.symlinks
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/generated_plugin_registrant.dart
+
+# Docker
+**/docker-compose.override.yml
+
+# Supabase
+supabase/.cache
